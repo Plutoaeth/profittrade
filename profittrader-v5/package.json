@@ -1,0 +1,1 @@
+{"name":"profittrader","version":"5.0.0","private":true,"main":"src/server.js","scripts":{"start":"node src/server.js","dev":"node src/server.js"},"engines":{"node":">=20"},"dependencies":{"bcryptjs":"^2.4.3","express":"^4.21.2","jsonwebtoken":"^9.0.2","nodemailer":"^6.9.16"}}
